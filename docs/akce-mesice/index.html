@@ -7,294 +7,116 @@
 <title>Měsíční akce: návrh směru bannerů · inSPORTline</title>
 <link rel="stylesheet" href="../assets/fonts.css">
 <link rel="icon" href="../assets/piktogram-cerveny.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="img/b-leden.webp">
 <style>
-  :root { --red: #E30613; --ink: #141414; --muted: #5f5f5f; --line: #e6e6e6; --soft: #f5f5f4;
-          --head: 'Saira Condensed', 'Arial Narrow', sans-serif; --body: 'Montserrat', system-ui, sans-serif; }
+  :root { --red: #E30613; --ink: #141414; --muted: #666; --line: #e6e6e6; --soft: #f5f5f4; }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; font-family: var(--body); font-weight: 500; color: var(--ink); background: #fff; line-height: 1.55; -webkit-font-smoothing: antialiased; }
-  a { color: inherit; }
+  body { margin: 0; font: 500 16px/1.6 'Montserrat', system-ui, sans-serif; color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased; }
   .wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
-  .pikto { width: 1.12em; height: 1em; display: inline-block; flex: none; }
-
   .bar { background: var(--red); color: #fff; }
-  .bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-  .logo { height: 26px; width: auto; display: block; }
-  .bar small { font-size: 13px; opacity: .9; }
+  .bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .logo { height: 24px; width: auto; display: block; }
+  .bar span { font-size: 13px; font-weight: 600; }
 
-  .hero { padding: 72px 0 48px; overflow: hidden; }
-  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 40px; align-items: center; }
-  .fan { position: relative; height: 440px; }
-  .fan a { position: absolute; width: 300px; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 60px -28px rgba(0,0,0,.55), 0 0 0 1px rgba(0,0,0,.05); transition: transform .3s ease; }
-  .fan a img { display: block; width: 100%; height: auto; }
-  .fan a:nth-child(1) { left: 0; top: 70px; transform: rotate(-7deg); z-index: 1; }
-  .fan a:nth-child(2) { left: 22%; top: 20px; transform: rotate(2deg); z-index: 2; }
-  .fan a:nth-child(3) { left: 44%; top: 96px; transform: rotate(9deg); z-index: 3; }
-  .fan a:hover { transform: rotate(0) translateY(-6px); z-index: 4; }
-  .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; }
-  .eyebrow .pikto { color: var(--red); font-size: 26px; }
-  h1 { font-family: var(--head); font-weight: 800; font-size: clamp(44px, 6.4vw, 84px); line-height: .98; margin: 18px 0 22px; letter-spacing: -.5px; max-width: 15ch; }
-  .lead { font-size: 19px; max-width: 46ch; color: #2b2b2b; margin: 0; }
-
-  .year { display: flex; gap: 5px; margin: 40px 0 0; flex-wrap: wrap; align-items: center; }
-  .year span.m { font-size: 12px; font-weight: 600; width: 46px; padding: 8px 0 7px; text-align: center; border-radius: 8px; }
-  .year .m-a { background: var(--red); color: #fff; }
-  .year .m-b { background: var(--soft); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
-  .year .m-c { background: #fff; color: var(--red); box-shadow: inset 0 0 0 2px var(--red); }
-  .year .m b { display: block; font-family: var(--head); font-size: 20px; line-height: 1; margin-top: 2px; }
-  .year-note { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
-
-  section { padding: 56px 0; }
-  h2 { font-family: var(--head); font-weight: 800; font-size: clamp(32px, 4vw, 48px); line-height: 1; margin: 0 0 10px; }
-  .sub { color: var(--muted); margin: 0 0 28px; max-width: 60ch; }
-
-  .demo { background: var(--soft); }
-  .controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin-bottom: 18px; }
-  .seg { display: inline-flex; background: #fff; border-radius: 12px; padding: 4px; box-shadow: inset 0 0 0 1px var(--line); }
-  .seg button, .toggle { font: 600 14px var(--body); border: 0; background: none; color: var(--ink); padding: 9px 16px; border-radius: 9px; cursor: pointer; }
+  .hero { padding: 56px 0 64px; background: var(--soft); }
+  .eyebrow { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; margin: 0; }
+  .pikto { width: 29px; height: 26px; color: var(--ink); flex: none; }
+  h1 { font-weight: 700; font-size: clamp(34px, 4.6vw, 52px); line-height: 1.1; margin: 14px 0 14px; }
+  .lead { font-size: 18px; max-width: 62ch; margin: 0 0 32px; color: #333; }
+  .seg { display: inline-flex; background: #fff; border-radius: 12px; padding: 4px; box-shadow: inset 0 0 0 1px var(--line); margin-bottom: 16px; }
+  .seg button { font: 600 15px 'Montserrat', sans-serif; border: 0; background: none; color: var(--ink); padding: 10px 18px; border-radius: 9px; cursor: pointer; min-height: 44px; }
   .seg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
-  .ctl-label { font-size: 12px; color: var(--muted); margin-right: 8px; font-weight: 600; }
-  .toggle { background: #fff; box-shadow: inset 0 0 0 1px var(--line); display: inline-flex; align-items: center; gap: 10px; }
-  .toggle i { width: 34px; height: 20px; border-radius: 10px; background: #cfcfcf; position: relative; transition: background .2s; }
-  .toggle i::after { content: ""; position: absolute; left: 3px; top: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: transform .2s; }
-  .toggle[aria-pressed="true"] i { background: var(--red); }
-  .toggle[aria-pressed="true"] i::after { transform: translateX(14px); }
-
   .stage { position: relative; aspect-ratio: 1400 / 500; border-radius: 14px; overflow: hidden; background: #ddd; box-shadow: 0 24px 60px -30px rgba(0,0,0,.45); }
-  .stage img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity .35s ease; }
+  .stage img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .35s ease; }
   .stage img.on { opacity: 1; }
-  .grid { position: absolute; inset: 0; background: rgba(15,15,15,.55); opacity: 0; transition: opacity .25s; pointer-events: none; }
-  .stage.show-grid .grid { opacity: 1; }
-  .zone { position: absolute; border: 2px dashed rgba(255,255,255,.95); border-radius: 6px; transition: all .35s ease; }
-  .zone b { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; border-radius: 50%; background: #fff; color: var(--ink); font: 700 12px/22px var(--body); text-align: center; }
-  .legend { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px 24px; list-style: none; padding: 0; margin: 22px 0 0; counter-reset: z; }
-  .legend li { display: flex; gap: 10px; font-size: 14px; line-height: 1.4; }
-  .legend li::before { counter-increment: z; content: counter(z); flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: #fff; font: 700 12px/22px var(--body); text-align: center; }
-  .legend span { color: var(--muted); display: block; font-size: 13px; }
 
-  .style { padding: 40px 0; border-top: 1px solid var(--line); }
-  .style:first-of-type { border-top: 0; padding-top: 8px; }
-  .style-head { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 22px; }
-  .letter { flex: none; width: 58px; height: 58px; border-radius: 12px; font: 800 36px/58px var(--head); text-align: center; }
-  .letter-a { background: var(--red); color: #fff; }
-  .letter-b { background: var(--soft); box-shadow: inset 0 0 0 1px var(--line); }
-  .letter-c { background: #fff; color: var(--red); box-shadow: inset 0 0 0 3px var(--red); }
-  .style h3 { font-family: var(--head); font-weight: 700; font-size: 30px; line-height: 1.05; margin: 2px 0 6px; }
-  .style-head p { margin: 0; color: var(--muted); max-width: 62ch; }
-  .formats { display: grid; gap: 26px; }
-  .fmt-label { font-size: 12px; font-weight: 600; color: var(--muted); margin: 0 0 10px; text-transform: none; }
-  .banners { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  .squares { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 290px)); gap: 18px; }
-  .squares figure { margin: 0; }
-  .squares figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
-  .shot { display: block; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 14px 34px -22px rgba(0,0,0,.5); transition: transform .2s; }
-  .shot:hover { transform: translateY(-2px); }
+  .styles { padding: 64px 0 24px; }
+  h2 { font-weight: 700; font-size: 32px; line-height: 1.15; margin: 0 0 8px; }
+  .style { padding: 36px 0 44px; border-bottom: 1px solid var(--line); }
+  .style:last-child { border-bottom: 0; }
+  .style h3 { display: flex; align-items: center; gap: 14px; font-size: 24px; font-weight: 700; margin: 0 0 6px; }
+  .style h3 span { width: 40px; height: 40px; border-radius: 10px; background: var(--ink); color: #fff; font-size: 20px; display: grid; place-items: center; }
+  .style > p { margin: 0 0 22px; color: var(--muted); }
+  .style .fmt { font-size: 13px; font-weight: 600; color: var(--muted); margin: 0 0 10px; }
+  .banners { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 26px; }
+  .squares { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 290px)); gap: 18px; }
+  figure { margin: 0; }
+  figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .shot { display: block; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 14px 34px -22px rgba(0,0,0,.5); }
   .shot img { display: block; width: 100%; height: auto; }
+  footer { padding: 8px 0 48px; font-size: 13px; color: var(--muted); }
 
-  .rules { background: var(--ink); color: #fff; }
-  .rules .sub { color: #bdbdbd; }
-  .rules ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px 40px; }
-  .rules li { display: flex; gap: 14px; align-items: baseline; }
-  .rules li .pikto { color: var(--red); font-size: 15px; transform: translateY(2px); }
-  .rules li span { color: #bdbdbd; display: block; font-size: 14px; }
-  .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--red); vertical-align: -1px; margin-right: 4px; box-shadow: 0 0 0 1px rgba(255,255,255,.3); }
-
-  footer { padding: 36px 0 56px; font-size: 13px; color: var(--muted); }
-  footer p { margin: 0 0 6px; max-width: 80ch; }
-
-  @media (max-width: 600px) { .bar small { display: none; } }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-  @media (max-width: 860px) {
+  @media (max-width: 760px) {
     .wrap { padding: 0 18px; }
     .banners { grid-template-columns: 1fr; }
-    .hero .wrap { grid-template-columns: 1fr; }
-    .fan { height: 300px; max-width: 360px; }
-    .fan a { width: 200px; }
-    .hero { padding-top: 48px; }
-    .zone b { width: 18px; height: 18px; font-size: 10px; line-height: 18px; left: -9px; top: -9px; }
+    .hero { padding-top: 40px; }
   }
+  @media (prefers-reduced-motion: reduce) { .stage img { transition: none; } }
 </style>
 </head>
 <body>
-<div class="bar"><div class="wrap"><svg class="logo" role="img" aria-label="inSPORTline" xmlns="http://www.w3.org/2000/svg" viewBox="-779 511 360 60"><path fill="#ffffff" d="M-728 512.1h-36.9c-4.2 0-8.2 3.4-8.8 7.6l-3.8 27.3c12.2-1.5 17.7-5.7 22.9-9.5 5.8-4.3 13.6-12.2 19.3-13.1 5-.8 9.2.5 12.8 3l1.1-7.7c.6-4.2-2.4-7.6-6.6-7.6zm-17.5 28.5c-2.3 1.3-5 2.8-8 4.1-7.4 3.3-16.5 4.3-24.3 4.6l-.4 3.1c3 .2 5.8.3 8.5.3 8.5 0 15.8-1 22.5-2.9 7.3-2.2 13-3.2 17.5-3.2 1.7 0 3.2.2 4.5.5l1.4-10.1c-2.7-.9-5.2-1.4-7.5-1.4-5.2-.1-9.2 2.2-14.2 5zm.2 13.7c-1.6.2-3.3.4-5.1.6-5.2.5-10.1.8-14.6.8-5.9 0-10.4-.5-13.6-1l-.3 2.1c-.6 4.2 2.4 7.6 6.6 7.6h36.9c4.2 0 8.2-3.4 8.8-7.6l.3-2.4c-2.4-.9-4.8-1.1-7.5-1.1-3.3 0-7.1.5-11.5 1zm284.9-24.5c-2 0-3.8.5-5.6 1.4-1.8.9-3.3 2.3-4.5 3.9l-.1-.1.7-5.2h-6.3l-4.2 30h6.6l2.4-17.2c.1-1.1.5-2 .9-3 .5-.9 1.1-1.8 1.8-2.4s1.5-1.2 2.5-1.6c.9-.4 2-.6 3.1-.6 2 0 3.4.5 4.1 1.5.8 1 1.1 2.7.8 5l-2.6 18.3h6.6l2.8-20.1c.5-3.3-.1-5.8-1.8-7.5-1.4-1.6-3.9-2.4-7.2-2.4zm40.2 16.7c.6-2.1.7-4.2.4-6.2-.3-2-.9-3.8-2-5.3-1-1.5-2.4-2.8-4.1-3.7-1.8-.9-3.8-1.4-6.2-1.4-2.2 0-4.3.4-6.2 1.2-1.9.8-3.6 1.9-5 3.3-1.5 1.4-2.6 3-3.6 4.8-.9 1.8-1.5 3.7-1.8 5.8-.3 2.2-.3 4.2.1 6.1.4 1.8 1.1 3.4 2.2 4.7 1.1 1.3 2.5 2.4 4.2 3.1 1.7.7 3.8 1.1 6.1 1.1 1.6 0 3.2-.2 4.8-.7 1.6-.4 3-1.1 4.3-2 1.3-.9 2.5-2 3.5-3.2 1-1.3 1.8-2.7 2.4-4.4h-6.3c-.8 1.7-1.9 2.9-3.2 3.7-1.3.8-2.9 1.2-4.9 1.2-1.4 0-2.6-.2-3.5-.7-.9-.4-1.7-1-2.3-1.8-.6-.7-.9-1.6-1.1-2.6-.2-1-.2-2-.1-3.1h22.3zm-20.4-7.1c.5-.9 1.2-1.6 1.9-2.3.8-.6 1.6-1.1 2.6-1.5 1-.4 2.1-.5 3.2-.5s2.1.2 3 .6c.9.4 1.6.9 2.1 1.6.5.6.9 1.4 1.2 2.3.2.9.3 1.8.3 2.7h-15.5c.3-1.1.7-2.1 1.2-2.9zm-51.8 20.4h6.6l4.3-30h-6.7zm-210.8-41.4l-.8 6.2h6.6l.9-6.2zm26.2 11.4c-2 0-3.8.5-5.6 1.4-1.8.9-3.3 2.3-4.5 3.9l-.1-.1.7-5.2h-6.3l-4.2 30h6.6l2.4-17.2c.1-1.1.5-2 .9-3 .5-.9 1.1-1.8 1.8-2.4.7-.7 1.5-1.2 2.5-1.6.9-.4 2-.6 3.1-.6 2 0 3.3.5 4.1 1.5.8 1 1.1 2.7.8 5l-2.6 18.3h6.6l2.8-20.1c.5-3.3-.1-5.8-1.8-7.5-1.4-1.6-3.9-2.4-7.2-2.4zm-32 30h6.6l4.3-30h-6.7zm210.4-41.4l-5.8 41.4h6.6l5.8-41.4zm12 0l-.8 6.2h6.6l.9-6.2zm-55.7 17.2h-.1l.9-6.2h-11l-4.3 30.4h12.1l1.5-10.5c.9-6.5 3.7-8.8 8.7-8.8.8 0 1.7.2 2.4.3l1.7-12.1c-.5-.1-1-.2-1.5-.2-4.8 0-8.1 2.3-10.4 7.1zm32.8-17.2h-11.9l-1.7 11h-4.5l-1 7h4.3l-1.8 12.7c-1.5 10.5.3 11.6 16.3 10.7l1.2-8.6h-1.9c-3.4 0-3.6-1-3.2-3.8l1.5-11h5.8l1-7h-5.8l1.7-11zm-97.6 10.1c-3.5 0-8.1 1.7-10.3 5.4h-.1l.6-4.5h-10.8l-5.7 40.8h12.1l1.9-13.4c1.7 2.6 3.9 3.9 7.2 3.9 6.8 0 14.8-4.4 16.5-16.3 1.1-8.4-2.2-15.9-11.4-15.9zm-.8 16.1c-.6 4.2-3 6.9-6.2 6.9-3.1 0-4.5-2.9-3.9-7.1.6-4.1 2.9-6.9 5.8-6.9 3.2 0 5 2.2 4.3 7.1zm34.7-16.1c-10.3 0-18.1 5.9-19.6 16.4-1.5 10.4 5.3 15.7 15.1 15.7s18-5.2 19.6-16.4c1.3-9.3-4.4-15.7-15.1-15.7zm3 15.8c-.8 5.7-3.1 8.2-6.4 8.2-3.1 0-4.9-2.5-4.1-8.2.5-3.4 2.3-7.7 6.4-7.7 3.3-.1 4.8 3.3 4.1 7.7zm-77.5-9.1c.9 0 1.8.2 2.3.8.6.5.9 1.2.9 2.2h11c.4-8.1-7.1-9.6-13.8-9.6-6.3 0-14.7 2.3-15.8 10-1.7 11.8 17.5 7.9 16.8 12.8-.3 2.2-2.4 2.7-4.2 2.7-1.2 0-2.2-.4-2.8-.9-.7-.6-1.1-1.6-.9-2.8h-11.5c-.5 8.2 6.9 10.3 13.8 10.3 11.2 0 17-4.3 17.9-10.6 1.6-11.4-18-8.5-17.4-12.8.2-1.5 1.6-2.1 3.7-2.1z"/></svg><small>Návrh k připomínkám · prosinec 2026</small></div></div>
+<div class="bar"><div class="wrap"><svg class="logo" role="img" aria-label="inSPORTline" xmlns="http://www.w3.org/2000/svg" viewBox="-779 511 360 60"><path fill="#ffffff" d="M-728 512.1h-36.9c-4.2 0-8.2 3.4-8.8 7.6l-3.8 27.3c12.2-1.5 17.7-5.7 22.9-9.5 5.8-4.3 13.6-12.2 19.3-13.1 5-.8 9.2.5 12.8 3l1.1-7.7c.6-4.2-2.4-7.6-6.6-7.6zm-17.5 28.5c-2.3 1.3-5 2.8-8 4.1-7.4 3.3-16.5 4.3-24.3 4.6l-.4 3.1c3 .2 5.8.3 8.5.3 8.5 0 15.8-1 22.5-2.9 7.3-2.2 13-3.2 17.5-3.2 1.7 0 3.2.2 4.5.5l1.4-10.1c-2.7-.9-5.2-1.4-7.5-1.4-5.2-.1-9.2 2.2-14.2 5zm.2 13.7c-1.6.2-3.3.4-5.1.6-5.2.5-10.1.8-14.6.8-5.9 0-10.4-.5-13.6-1l-.3 2.1c-.6 4.2 2.4 7.6 6.6 7.6h36.9c4.2 0 8.2-3.4 8.8-7.6l.3-2.4c-2.4-.9-4.8-1.1-7.5-1.1-3.3 0-7.1.5-11.5 1zm284.9-24.5c-2 0-3.8.5-5.6 1.4-1.8.9-3.3 2.3-4.5 3.9l-.1-.1.7-5.2h-6.3l-4.2 30h6.6l2.4-17.2c.1-1.1.5-2 .9-3 .5-.9 1.1-1.8 1.8-2.4s1.5-1.2 2.5-1.6c.9-.4 2-.6 3.1-.6 2 0 3.4.5 4.1 1.5.8 1 1.1 2.7.8 5l-2.6 18.3h6.6l2.8-20.1c.5-3.3-.1-5.8-1.8-7.5-1.4-1.6-3.9-2.4-7.2-2.4zm40.2 16.7c.6-2.1.7-4.2.4-6.2-.3-2-.9-3.8-2-5.3-1-1.5-2.4-2.8-4.1-3.7-1.8-.9-3.8-1.4-6.2-1.4-2.2 0-4.3.4-6.2 1.2-1.9.8-3.6 1.9-5 3.3-1.5 1.4-2.6 3-3.6 4.8-.9 1.8-1.5 3.7-1.8 5.8-.3 2.2-.3 4.2.1 6.1.4 1.8 1.1 3.4 2.2 4.7 1.1 1.3 2.5 2.4 4.2 3.1 1.7.7 3.8 1.1 6.1 1.1 1.6 0 3.2-.2 4.8-.7 1.6-.4 3-1.1 4.3-2 1.3-.9 2.5-2 3.5-3.2 1-1.3 1.8-2.7 2.4-4.4h-6.3c-.8 1.7-1.9 2.9-3.2 3.7-1.3.8-2.9 1.2-4.9 1.2-1.4 0-2.6-.2-3.5-.7-.9-.4-1.7-1-2.3-1.8-.6-.7-.9-1.6-1.1-2.6-.2-1-.2-2-.1-3.1h22.3zm-20.4-7.1c.5-.9 1.2-1.6 1.9-2.3.8-.6 1.6-1.1 2.6-1.5 1-.4 2.1-.5 3.2-.5s2.1.2 3 .6c.9.4 1.6.9 2.1 1.6.5.6.9 1.4 1.2 2.3.2.9.3 1.8.3 2.7h-15.5c.3-1.1.7-2.1 1.2-2.9zm-51.8 20.4h6.6l4.3-30h-6.7zm-210.8-41.4l-.8 6.2h6.6l.9-6.2zm26.2 11.4c-2 0-3.8.5-5.6 1.4-1.8.9-3.3 2.3-4.5 3.9l-.1-.1.7-5.2h-6.3l-4.2 30h6.6l2.4-17.2c.1-1.1.5-2 .9-3 .5-.9 1.1-1.8 1.8-2.4.7-.7 1.5-1.2 2.5-1.6.9-.4 2-.6 3.1-.6 2 0 3.3.5 4.1 1.5.8 1 1.1 2.7.8 5l-2.6 18.3h6.6l2.8-20.1c.5-3.3-.1-5.8-1.8-7.5-1.4-1.6-3.9-2.4-7.2-2.4zm-32 30h6.6l4.3-30h-6.7zm210.4-41.4l-5.8 41.4h6.6l5.8-41.4zm12 0l-.8 6.2h6.6l.9-6.2zm-55.7 17.2h-.1l.9-6.2h-11l-4.3 30.4h12.1l1.5-10.5c.9-6.5 3.7-8.8 8.7-8.8.8 0 1.7.2 2.4.3l1.7-12.1c-.5-.1-1-.2-1.5-.2-4.8 0-8.1 2.3-10.4 7.1zm32.8-17.2h-11.9l-1.7 11h-4.5l-1 7h4.3l-1.8 12.7c-1.5 10.5.3 11.6 16.3 10.7l1.2-8.6h-1.9c-3.4 0-3.6-1-3.2-3.8l1.5-11h5.8l1-7h-5.8l1.7-11zm-97.6 10.1c-3.5 0-8.1 1.7-10.3 5.4h-.1l.6-4.5h-10.8l-5.7 40.8h12.1l1.9-13.4c1.7 2.6 3.9 3.9 7.2 3.9 6.8 0 14.8-4.4 16.5-16.3 1.1-8.4-2.2-15.9-11.4-15.9zm-.8 16.1c-.6 4.2-3 6.9-6.2 6.9-3.1 0-4.5-2.9-3.9-7.1.6-4.1 2.9-6.9 5.8-6.9 3.2 0 5 2.2 4.3 7.1zm34.7-16.1c-10.3 0-18.1 5.9-19.6 16.4-1.5 10.4 5.3 15.7 15.1 15.7s18-5.2 19.6-16.4c1.3-9.3-4.4-15.7-15.1-15.7zm3 15.8c-.8 5.7-3.1 8.2-6.4 8.2-3.1 0-4.9-2.5-4.1-8.2.5-3.4 2.3-7.7 6.4-7.7 3.3-.1 4.8 3.3 4.1 7.7zm-77.5-9.1c.9 0 1.8.2 2.3.8.6.5.9 1.2.9 2.2h11c.4-8.1-7.1-9.6-13.8-9.6-6.3 0-14.7 2.3-15.8 10-1.7 11.8 17.5 7.9 16.8 12.8-.3 2.2-2.4 2.7-4.2 2.7-1.2 0-2.2-.4-2.8-.9-.7-.6-1.1-1.6-.9-2.8h-11.5c-.5 8.2 6.9 10.3 13.8 10.3 11.2 0 17-4.3 17.9-10.6 1.6-11.4-18-8.5-17.4-12.8.2-1.5 1.6-2.1 3.7-2.1z"/></svg><span>Návrh 12/2026</span></div></div>
 
 <header class="hero"><div class="wrap">
-  <div>
-  <span class="eyebrow"><svg class="pikto" viewBox="277.02 399.44 40.51 36.11" aria-hidden="true"><path fill="currentColor" d="M 294.20 416.98 C 298.17 414.05 303.56 408.54 307.52 407.93 C 310.97 407.40 313.85 408.29 316.37 410.02 L 317.12 404.69 C 317.53 401.80 315.47 399.44 312.55 399.44 L 287.07 399.44 C 284.15 399.44 281.43 401.80 281.02 404.69 L 278.37 423.55 C 286.82 422.54 290.62 419.63 294.20 416.98"/><path fill="currentColor" d="M 299.25 425.46 C 304.26 423.97 308.21 423.24 311.34 423.24 C 312.54 423.24 313.56 423.36 314.47 423.57 L 315.45 416.56 C 313.57 415.92 311.87 415.61 310.27 415.61 C 306.71 415.61 303.95 417.14 300.45 419.08 C 298.83 419.98 297.00 421 294.91 421.93 C 289.82 424.22 283.55 424.92 278.15 425.12 L 277.85 427.27 C 279.90 427.41 281.88 427.49 283.75 427.49 C 289.59 427.49 294.66 426.82 299.25 425.46"/><path fill="currentColor" d="M 308.55 427.87 C 306.28 427.87 303.67 428.18 300.65 428.53 C 299.53 428.66 298.36 428.80 297.11 428.93 C 293.55 429.31 290.15 429.50 287.01 429.50 C 282.94 429.50 279.85 429.18 277.64 428.82 L 277.42 430.29 C 277.02 433.18 279.08 435.54 282.00 435.54 L 307.47 435.54 C 310.39 435.54 313.12 433.18 313.52 430.29 L 313.75 428.66 C 312.11 428.06 310.41 427.87 308.55 427.87"/></svg> Akce měsíce</span>
+  <p class="eyebrow"><svg class="pikto" viewBox="277.02 399.44 40.51 36.11" aria-hidden="true"><path fill="currentColor" d="M 294.20 416.98 C 298.17 414.05 303.56 408.54 307.52 407.93 C 310.97 407.40 313.85 408.29 316.37 410.02 L 317.12 404.69 C 317.53 401.80 315.47 399.44 312.55 399.44 L 287.07 399.44 C 284.15 399.44 281.43 401.80 281.02 404.69 L 278.37 423.55 C 286.82 422.54 290.62 419.63 294.20 416.98"/><path fill="currentColor" d="M 299.25 425.46 C 304.26 423.97 308.21 423.24 311.34 423.24 C 312.54 423.24 313.56 423.36 314.47 423.57 L 315.45 416.56 C 313.57 415.92 311.87 415.61 310.27 415.61 C 306.71 415.61 303.95 417.14 300.45 419.08 C 298.83 419.98 297.00 421 294.91 421.93 C 289.82 424.22 283.55 424.92 278.15 425.12 L 277.85 427.27 C 279.90 427.41 281.88 427.49 283.75 427.49 C 289.59 427.49 294.66 426.82 299.25 425.46"/><path fill="currentColor" d="M 308.55 427.87 C 306.28 427.87 303.67 428.18 300.65 428.53 C 299.53 428.66 298.36 428.80 297.11 428.93 C 293.55 429.31 290.15 429.50 287.01 429.50 C 282.94 429.50 279.85 429.18 277.64 428.82 L 277.42 430.29 C 277.02 433.18 279.08 435.54 282.00 435.54 L 307.47 435.54 C 310.39 435.54 313.12 433.18 313.52 430.29 L 313.75 428.66 C 312.11 428.06 310.41 427.87 308.55 427.87"/></svg>Akce měsíce</p>
   <h1>Bannery měsíční akce</h1>
   <p class="lead">Návrh směru pro e-shop. Prvky jsou pokaždé na stejném místě, takže akci zákazník pozná na první pohled. Styl se může měsíc od měsíce střídat, aby banner nezevšedněl.</p>
-  <div class="year" aria-label="Příklad střídání stylů v roce">
-    <span class="m m-a" title="leden">led<b>A</b></span><span class="m m-b" title="únor">úno<b>B</b></span><span class="m m-c" title="březen">bře<b>C</b></span>
-    <span class="m m-a" title="duben">dub<b>A</b></span><span class="m m-b" title="květen">kvě<b>B</b></span><span class="m m-c" title="červen">čvn<b>C</b></span>
-    <span class="m m-a" title="červenec">čvc<b>A</b></span><span class="m m-b" title="srpen">srp<b>B</b></span><span class="m m-c" title="září">zář<b>C</b></span>
-    <span class="m m-a" title="říjen">říj<b>A</b></span><span class="m m-b" title="listopad">lis<b>B</b></span><span class="m m-c" title="prosinec">pro<b>C</b></span>
+  <div class="seg" role="group" aria-label="Styl">
+    <button type="button" data-v="a">A Červená</button><button type="button" data-v="b" aria-pressed="true">B Světlá</button><button type="button" data-v="c">C Okno</button>
   </div>
-  <p class="year-note">Jen příklad. Pořadí stylů se dá určit podle sortimentu a sezóny.</p>
-  </div>
-  <div class="fan" aria-hidden="true">
-    <a href="#styl-a" tabindex="-1"><img src="img/a-ctverec.webp" alt=""></a>
-    <a href="#styl-b" tabindex="-1"><img src="img/b-ctverec.webp" alt=""></a>
-    <a href="#styl-c" tabindex="-1"><img src="img/c-ctverec.webp" alt=""></a>
+  <div class="stage" id="stage">
+    <img src="img/b-leden.webp" alt="B Světlá výloha, banner" class="on"><img src="img/a-leden.webp" alt="">
   </div>
 </div></header>
 
-<section class="demo" id="rozvrzeni"><div class="wrap">
-  <h2>Stejné rozvržení, jiný styl</h2>
-  <p class="sub">Přepni styl a měsíc. Levý sloupec s textem zůstává na místě, mění se jen plocha a způsob, jak je podaná fotka.</p>
-  <div class="controls">
-    <div><span class="ctl-label">Styl</span><div class="seg" data-ctl="style">
-      <button type="button" data-v="a">A Červená</button><button type="button" data-v="b" aria-pressed="true">B Světlá</button><button type="button" data-v="c">C Okno</button>
-    </div></div>
-    <div><span class="ctl-label">Měsíc</span><div class="seg" data-ctl="month">
-      <button type="button" data-v="leden" aria-pressed="true">leden</button><button type="button" data-v="unor">únor</button>
-    </div></div>
-    <button type="button" class="toggle" id="gridToggle" aria-pressed="false"><i></i>Ukázat rozvržení</button>
-  </div>
-  <div class="stage" id="stage">
-    <img src="img/b-leden.webp" alt="" class="on">
-    <img src="" alt="">
-    <div class="grid" aria-hidden="true">
-      <div class="zone" data-z="1"><b>1</b></div><div class="zone" data-z="2"><b>2</b></div><div class="zone" data-z="3"><b>3</b></div>
-      <div class="zone" data-z="4"><b>4</b></div><div class="zone" data-z="5"><b>5</b></div><div class="zone" data-z="6"><b>6</b></div>
-      <div class="zone" data-z="7"><b>7</b></div>
-    </div>
-  </div>
-  <ol class="legend">
-    <li><div>Akce měsíce a název měsíce<span>s piktogramem ze symbolu loga</span></div></li>
-    <li><div>Kategorie<span>vždy konkrétní: Běžecké pásy, ne Fitness</span></div></li>
-    <li><div>Sleva<span>„až −XX %“, největší prvek banneru</span></div></li>
-    <li><div>Tlačítko Nakupovat<span>černé na červené, červené na světlé</span></div></li>
-    <li><div>Platnost akce<span>na mobilním čtverci se vynechává</span></div></li>
-    <li><div>Fotka<span>skutečná fotka z galerie, žádné výřezy</span></div></li>
-    <li><div>Jeden produkt s cenou<span>ne ceník, jen jeden tahák</span></div></li>
-  </ol>
-</div></section>
-
-<section id="styly"><div class="wrap">
+<section class="styles"><div class="wrap">
   <h2>Tři styly</h2>
-  <p class="sub">Každý styl má banner pro e-shop a čtverec pro mobil. Kliknutím otevřeš obrázek ve větším.</p>
   
-    <article class="style" id="styl-a">
-      <header class="style-head">
-        <span class="letter letter-a">A</span>
-        <div><h3>Červená výloha</h3><p>Plná červená plocha vlevo, fotka přes celou výšku se zkoseným okrajem, na fotce cenovka jednoho produktu.</p></div>
-      </header>
-      <div class="formats">
-        <div class="fmt fmt-banner">
-          <p class="fmt-label">E-shop, banner 1400 × 500</p>
-          <div class="banners">
-            <a class="shot " href="img/a-leden.webp" target="_blank" rel="noopener"><img src="img/a-leden.webp" alt="A Červená výloha, banner leden" loading="lazy"></a>
-            <a class="shot " href="img/a-unor.webp" target="_blank" rel="noopener"><img src="img/a-unor.webp" alt="A Červená výloha, banner únor" loading="lazy"></a>
-          </div>
-        </div>
-        <div class="fmt fmt-square">
-          <p class="fmt-label">Mobil a e-shop, čtverec 450 × 450</p>
-          <div class="squares"><figure><a class="shot sq" href="img/a-ctverec.webp" target="_blank" rel="noopener"><img src="img/a-ctverec.webp" alt="A Červená výloha, čtverec 450×450, pás s fotkou" loading="lazy"></a><figcaption>pás s fotkou</figcaption></figure><figure><a class="shot sq" href="img/a-ctverec-2.webp" target="_blank" rel="noopener"><img src="img/a-ctverec-2.webp" alt="A Červená výloha, čtverec 450×450, text vlevo, fotka vpravo" loading="lazy"></a><figcaption>text vlevo, fotka vpravo</figcaption></figure></div>
-        </div>
-      </div>
-    </article>
-    <article class="style" id="styl-b">
-      <header class="style-head">
-        <span class="letter letter-b">B</span>
-        <div><h3>Světlá výloha</h3><p>Stejná kompozice jako A, jen na světlém pozadí s linkami. Klidnější, víc nechá vyniknout fotku.</p></div>
-      </header>
-      <div class="formats">
-        <div class="fmt fmt-banner">
-          <p class="fmt-label">E-shop, banner 1400 × 500</p>
-          <div class="banners">
-            <a class="shot " href="img/b-leden.webp" target="_blank" rel="noopener"><img src="img/b-leden.webp" alt="B Světlá výloha, banner leden" loading="lazy"></a>
-            <a class="shot " href="img/b-unor.webp" target="_blank" rel="noopener"><img src="img/b-unor.webp" alt="B Světlá výloha, banner únor" loading="lazy"></a>
-          </div>
-        </div>
-        <div class="fmt fmt-square">
-          <p class="fmt-label">Mobil a e-shop, čtverec 450 × 450</p>
-          <div class="squares"><figure><a class="shot sq" href="img/b-ctverec.webp" target="_blank" rel="noopener"><img src="img/b-ctverec.webp" alt="B Světlá výloha, čtverec 450×450, pás s fotkou" loading="lazy"></a><figcaption>pás s fotkou</figcaption></figure><figure><a class="shot sq" href="img/b-ctverec-2.webp" target="_blank" rel="noopener"><img src="img/b-ctverec-2.webp" alt="B Světlá výloha, čtverec 450×450, text vlevo, fotka vpravo" loading="lazy"></a><figcaption>text vlevo, fotka vpravo</figcaption></figure></div>
-        </div>
-      </div>
-    </article>
-    <article class="style" id="styl-c">
-      <header class="style-head">
-        <span class="letter letter-c">C</span>
-        <div><h3>Symbol jako okno</h3><p>Fotka i produkt na bílém sedí v rámech, které kopírují zkosený tvar symbolu z loga.</p></div>
-      </header>
-      <div class="formats">
-        <div class="fmt fmt-banner">
-          <p class="fmt-label">E-shop, banner 1400 × 500</p>
-          <div class="banners">
-            <a class="shot " href="img/c-leden.webp" target="_blank" rel="noopener"><img src="img/c-leden.webp" alt="C Symbol jako okno, banner leden" loading="lazy"></a>
-            <a class="shot " href="img/c-unor.webp" target="_blank" rel="noopener"><img src="img/c-unor.webp" alt="C Symbol jako okno, banner únor" loading="lazy"></a>
-          </div>
-        </div>
-        <div class="fmt fmt-square">
-          <p class="fmt-label">Mobil a e-shop, čtverec 450 × 450</p>
-          <div class="squares"><figure><a class="shot sq" href="img/c-ctverec.webp" target="_blank" rel="noopener"><img src="img/c-ctverec.webp" alt="C Symbol jako okno, čtverec 450×450, čtverec" loading="lazy"></a><figcaption>čtverec</figcaption></figure></div>
-        </div>
-      </div>
-    </article>
+  <article class="style" id="styl-a">
+    <h3><span>A</span>Červená výloha</h3>
+    <p>Červená plocha, fotka přes celou výšku se zkoseným okrajem, na fotce jeden produkt s cenou.</p>
+    <p class="fmt">Banner 1400 × 500</p>
+    <div class="banners"><a class="shot" href="img/a-leden.webp" target="_blank" rel="noopener"><img src="img/a-leden.webp" alt="A Červená výloha, banner leden" loading="lazy"></a><a class="shot" href="img/a-unor.webp" target="_blank" rel="noopener"><img src="img/a-unor.webp" alt="A Červená výloha, banner únor" loading="lazy"></a></div>
+    <p class="fmt">Čtverec 1000 × 1000</p>
+    <div class="squares"><figure><a class="shot" href="img/a-ctverec.webp" target="_blank" rel="noopener"><img src="img/a-ctverec.webp" alt="A Červená výloha, čtverec 1000×1000" loading="lazy"></a><figcaption>pás s fotkou</figcaption></figure><figure><a class="shot" href="img/a-ctverec-2.webp" target="_blank" rel="noopener"><img src="img/a-ctverec-2.webp" alt="A Červená výloha, čtverec 1000×1000" loading="lazy"></a><figcaption>text vlevo, fotka vpravo</figcaption></figure></div>
+  </article>
+  <article class="style" id="styl-b">
+    <h3><span>B</span>Světlá výloha</h3>
+    <p>Stejná kompozice jako A na světlém pozadí s linkami.</p>
+    <p class="fmt">Banner 1400 × 500</p>
+    <div class="banners"><a class="shot" href="img/b-leden.webp" target="_blank" rel="noopener"><img src="img/b-leden.webp" alt="B Světlá výloha, banner leden" loading="lazy"></a><a class="shot" href="img/b-unor.webp" target="_blank" rel="noopener"><img src="img/b-unor.webp" alt="B Světlá výloha, banner únor" loading="lazy"></a></div>
+    <p class="fmt">Čtverec 1000 × 1000</p>
+    <div class="squares"><figure><a class="shot" href="img/b-ctverec.webp" target="_blank" rel="noopener"><img src="img/b-ctverec.webp" alt="B Světlá výloha, čtverec 1000×1000" loading="lazy"></a><figcaption>pás s fotkou</figcaption></figure><figure><a class="shot" href="img/b-ctverec-2.webp" target="_blank" rel="noopener"><img src="img/b-ctverec-2.webp" alt="B Světlá výloha, čtverec 1000×1000" loading="lazy"></a><figcaption>text vlevo, fotka vpravo</figcaption></figure></div>
+  </article>
+  <article class="style" id="styl-c">
+    <h3><span>C</span>Symbol jako okno</h3>
+    <p>Fotka i produkt v rámech, které kopírují tvar symbolu z loga.</p>
+    <p class="fmt">Banner 1400 × 500</p>
+    <div class="banners"><a class="shot" href="img/c-leden.webp" target="_blank" rel="noopener"><img src="img/c-leden.webp" alt="C Symbol jako okno, banner leden" loading="lazy"></a><a class="shot" href="img/c-unor.webp" target="_blank" rel="noopener"><img src="img/c-unor.webp" alt="C Symbol jako okno, banner únor" loading="lazy"></a></div>
+    <p class="fmt">Čtverec 1000 × 1000</p>
+    <div class="squares"><figure><a class="shot" href="img/c-ctverec.webp" target="_blank" rel="noopener"><img src="img/c-ctverec.webp" alt="C Symbol jako okno, čtverec 1000×1000" loading="lazy"></a></figure></div>
+  </article>
 </div></section>
 
-<section class="rules" id="pravidla"><div class="wrap">
-  <h2>Co platí vždy</h2>
-  <p class="sub">Těchto pár věcí drží všechny styly pohromadě.</p>
-  <ul>
-    <li><svg class="pikto" viewBox="277.02 399.44 40.51 36.11" aria-hidden="true"><path fill="currentColor" d="M 294.20 416.98 C 298.17 414.05 303.56 408.54 307.52 407.93 C 310.97 407.40 313.85 408.29 316.37 410.02 L 317.12 404.69 C 317.53 401.80 315.47 399.44 312.55 399.44 L 287.07 399.44 C 284.15 399.44 281.43 401.80 281.02 404.69 L 278.37 423.55 C 286.82 422.54 290.62 419.63 294.20 416.98"/><path fill="currentColor" d="M 299.25 425.46 C 304.26 423.97 308.21 423.24 311.34 423.24 C 312.54 423.24 313.56 423.36 314.47 423.57 L 315.45 416.56 C 313.57 415.92 311.87 415.61 310.27 415.61 C 306.71 415.61 303.95 417.14 300.45 419.08 C 298.83 419.98 297.00 421 294.91 421.93 C 289.82 424.22 283.55 424.92 278.15 425.12 L 277.85 427.27 C 279.90 427.41 281.88 427.49 283.75 427.49 C 289.59 427.49 294.66 426.82 299.25 425.46"/><path fill="currentColor" d="M 308.55 427.87 C 306.28 427.87 303.67 428.18 300.65 428.53 C 299.53 428.66 298.36 428.80 297.11 428.93 C 293.55 429.31 290.15 429.50 287.01 429.50 C 282.94 429.50 279.85 429.18 277.64 428.82 L 277.42 430.29 C 277.02 433.18 279.08 435.54 282.00 435.54 L 307.47 435.54 C 310.39 435.54 313.12 433.18 313.52 430.29 L 313.75 428.66 C 312.11 428.06 310.41 427.87 308.55 427.87"/></svg><div><i class="swatch"></i>Červená #E30613<span>z loga a webu, vždy plná, bez přechodu</span></div></li>
-    <li><svg class="pikto" viewBox="277.02 399.44 40.51 36.11" aria-hidden="true"><path fill="currentColor" d="M 294.20 416.98 C 298.17 414.05 303.56 408.54 307.52 407.93 C 310.97 407.40 313.85 408.29 316.37 410.02 L 317.12 404.69 C 317.53 401.80 315.47 399.44 312.55 399.44 L 287.07 399.44 C 284.15 399.44 281.43 401.80 281.02 404.69 L 278.37 423.55 C 286.82 422.54 290.62 419.63 294.20 416.98"/><path fill="currentColor" d="M 299.25 425.46 C 304.26 423.97 308.21 423.24 311.34 423.24 C 312.54 423.24 313.56 423.36 314.47 423.57 L 315.45 416.56 C 313.57 415.92 311.87 415.61 310.27 415.61 C 306.71 415.61 303.95 417.14 300.45 419.08 C 298.83 419.98 297.00 421 294.91 421.93 C 289.82 424.22 283.55 424.92 278.15 425.12 L 277.85 427.27 C 279.90 427.41 281.88 427.49 283.75 427.49 C 289.59 427.49 294.66 426.82 299.25 425.46"/><path fill="currentColor" d="M 308.55 427.87 C 306.28 427.87 303.67 428.18 300.65 428.53 C 299.53 428.66 298.36 428.80 297.11 428.93 C 293.55 429.31 290.15 429.50 287.01 429.50 C 282.94 429.50 279.85 429.18 277.64 428.82 L 277.42 430.29 C 277.02 433.18 279.08 435.54 282.00 435.54 L 307.47 435.54 C 310.39 435.54 313.12 433.18 313.52 430.29 L 313.75 428.66 C 312.11 428.06 310.41 427.87 308.55 427.87"/></svg><div>Na červené jen bílý text<span>černý text na červené nepoužíváme</span></div></li>
-    <li><svg class="pikto" viewBox="277.02 399.44 40.51 36.11" aria-hidden="true"><path fill="currentColor" d="M 294.20 416.98 C 298.17 414.05 303.56 408.54 307.52 407.93 C 310.97 407.40 313.85 408.29 316.37 410.02 L 317.12 404.69 C 317.53 401.80 315.47 399.44 312.55 399.44 L 287.07 399.44 C 284.15 399.44 281.43 401.80 281.02 404.69 L 278.37 423.55 C 286.82 422.54 290.62 419.63 294.20 416.98"/><path fill="currentColor" d="M 299.25 425.46 C 304.26 423.97 308.21 423.24 311.34 423.24 C 312.54 423.24 313.56 423.36 314.47 423.57 L 315.45 416.56 C 313.57 415.92 311.87 415.61 310.27 415.61 C 306.71 415.61 303.95 417.14 300.45 419.08 C 298.83 419.98 297.00 421 294.91 421.93 C 289.82 424.22 283.55 424.92 278.15 425.12 L 277.85 427.27 C 279.90 427.41 281.88 427.49 283.75 427.49 C 289.59 427.49 294.66 426.82 299.25 425.46"/><path fill="currentColor" d="M 308.55 427.87 C 306.28 427.87 303.67 428.18 300.65 428.53 C 299.53 428.66 298.36 428.80 297.11 428.93 C 293.55 429.31 290.15 429.50 287.01 429.50 C 282.94 429.50 279.85 429.18 277.64 428.82 L 277.42 430.29 C 277.02 433.18 279.08 435.54 282.00 435.54 L 307.47 435.54 C 310.39 435.54 313.12 433.18 313.52 430.29 L 313.75 428.66 C 312.11 428.06 310.41 427.87 308.55 427.87"/></svg><div>Piktogram místo proužku<span>bílý na červené, černý na světlém pozadí</span></div></li>
-    <li><svg class="pikto" viewBox="277.02 399.44 40.51 36.11" aria-hidden="true"><path fill="currentColor" d="M 294.20 416.98 C 298.17 414.05 303.56 408.54 307.52 407.93 C 310.97 407.40 313.85 408.29 316.37 410.02 L 317.12 404.69 C 317.53 401.80 315.47 399.44 312.55 399.44 L 287.07 399.44 C 284.15 399.44 281.43 401.80 281.02 404.69 L 278.37 423.55 C 286.82 422.54 290.62 419.63 294.20 416.98"/><path fill="currentColor" d="M 299.25 425.46 C 304.26 423.97 308.21 423.24 311.34 423.24 C 312.54 423.24 313.56 423.36 314.47 423.57 L 315.45 416.56 C 313.57 415.92 311.87 415.61 310.27 415.61 C 306.71 415.61 303.95 417.14 300.45 419.08 C 298.83 419.98 297.00 421 294.91 421.93 C 289.82 424.22 283.55 424.92 278.15 425.12 L 277.85 427.27 C 279.90 427.41 281.88 427.49 283.75 427.49 C 289.59 427.49 294.66 426.82 299.25 425.46"/><path fill="currentColor" d="M 308.55 427.87 C 306.28 427.87 303.67 428.18 300.65 428.53 C 299.53 428.66 298.36 428.80 297.11 428.93 C 293.55 429.31 290.15 429.50 287.01 429.50 C 282.94 429.50 279.85 429.18 277.64 428.82 L 277.42 430.29 C 277.02 433.18 279.08 435.54 282.00 435.54 L 307.47 435.54 C 310.39 435.54 313.12 433.18 313.52 430.29 L 313.75 428.66 C 312.11 428.06 310.41 427.87 308.55 427.87"/></svg><div>Skutečné fotky<span>produkt buď na fotce, nebo na bílém v rámu</span></div></li>
-    <li><svg class="pikto" viewBox="277.02 399.44 40.51 36.11" aria-hidden="true"><path fill="currentColor" d="M 294.20 416.98 C 298.17 414.05 303.56 408.54 307.52 407.93 C 310.97 407.40 313.85 408.29 316.37 410.02 L 317.12 404.69 C 317.53 401.80 315.47 399.44 312.55 399.44 L 287.07 399.44 C 284.15 399.44 281.43 401.80 281.02 404.69 L 278.37 423.55 C 286.82 422.54 290.62 419.63 294.20 416.98"/><path fill="currentColor" d="M 299.25 425.46 C 304.26 423.97 308.21 423.24 311.34 423.24 C 312.54 423.24 313.56 423.36 314.47 423.57 L 315.45 416.56 C 313.57 415.92 311.87 415.61 310.27 415.61 C 306.71 415.61 303.95 417.14 300.45 419.08 C 298.83 419.98 297.00 421 294.91 421.93 C 289.82 424.22 283.55 424.92 278.15 425.12 L 277.85 427.27 C 279.90 427.41 281.88 427.49 283.75 427.49 C 289.59 427.49 294.66 426.82 299.25 425.46"/><path fill="currentColor" d="M 308.55 427.87 C 306.28 427.87 303.67 428.18 300.65 428.53 C 299.53 428.66 298.36 428.80 297.11 428.93 C 293.55 429.31 290.15 429.50 287.01 429.50 C 282.94 429.50 279.85 429.18 277.64 428.82 L 277.42 430.29 C 277.02 433.18 279.08 435.54 282.00 435.54 L 307.47 435.54 C 310.39 435.54 313.12 433.18 313.52 430.29 L 313.75 428.66 C 312.11 428.06 310.41 427.87 308.55 427.87"/></svg><div>Bannery na e-shopu bez loga<span>logo patří jen do formátů pro sociální sítě</span></div></li>
-    <li><svg class="pikto" viewBox="277.02 399.44 40.51 36.11" aria-hidden="true"><path fill="currentColor" d="M 294.20 416.98 C 298.17 414.05 303.56 408.54 307.52 407.93 C 310.97 407.40 313.85 408.29 316.37 410.02 L 317.12 404.69 C 317.53 401.80 315.47 399.44 312.55 399.44 L 287.07 399.44 C 284.15 399.44 281.43 401.80 281.02 404.69 L 278.37 423.55 C 286.82 422.54 290.62 419.63 294.20 416.98"/><path fill="currentColor" d="M 299.25 425.46 C 304.26 423.97 308.21 423.24 311.34 423.24 C 312.54 423.24 313.56 423.36 314.47 423.57 L 315.45 416.56 C 313.57 415.92 311.87 415.61 310.27 415.61 C 306.71 415.61 303.95 417.14 300.45 419.08 C 298.83 419.98 297.00 421 294.91 421.93 C 289.82 424.22 283.55 424.92 278.15 425.12 L 277.85 427.27 C 279.90 427.41 281.88 427.49 283.75 427.49 C 289.59 427.49 294.66 426.82 299.25 425.46"/><path fill="currentColor" d="M 308.55 427.87 C 306.28 427.87 303.67 428.18 300.65 428.53 C 299.53 428.66 298.36 428.80 297.11 428.93 C 293.55 429.31 290.15 429.50 287.01 429.50 C 282.94 429.50 279.85 429.18 277.64 428.82 L 277.42 430.29 C 277.02 433.18 279.08 435.54 282.00 435.54 L 307.47 435.54 C 310.39 435.54 313.12 433.18 313.52 430.29 L 313.75 428.66 C 312.11 428.06 310.41 427.87 308.55 427.87"/></svg><div>Dva formáty<span>banner 1400 × 500 a čtverec 450 × 450 pro kategorie a detail produktu</span></div></li>
-  </ul>
-</div></section>
-
-<footer><div class="wrap">
-  <p>Návrh vznikl v marketingu inSPORTline. Po schválení směru doplníme podklady a stručnou dokumentaci pro grafiku.</p>
-  <p>Písmo v náhledech je Saira Condensed jako náhrada webového Etelka Narrow. Ceny a produkty jsou ilustrační.</p>
-</div></footer>
+<footer><div class="wrap">Ceny a produkty jsou ilustrační. Písmo v bannerech je náhrada za Etelka Narrow.</div></footer>
 
 <script>
-(() => {
-  // zones in % of the 1400 × 500 banner: [left, top, width, height]
-  const COMMON = { 1: [5.1, 9.2, 21.6, 8.8], 2: [5, 20.4, 32.6, 17.6], 3: [5.1, 39.2, 25, 25.6], 4: [5.1, 71.6, 13.6, 12], 5: [5.1, 86, 26.6, 4.8] };
-  const SIDE = {
-    a: { 6: [42.6, 5, 56.2, 90], 7: [71.3, 54.4, 27.8, 28.2] },
-    b: { 6: [42.6, 5, 56.2, 90], 7: [71.3, 56.8, 25.6, 26.4] },
-    c: { 6: [54.3, 7.6, 43.2, 81], 7: [38.1, 24.4, 26.8, 72] },
-  };
-  const stage = document.getElementById('stage');
-  const imgs = stage.querySelectorAll('img');
-  let cur = 0, state = { style: 'b', month: 'leden' };
-  const label = { a: 'A Červená výloha', b: 'B Světlá výloha', c: 'C Symbol jako okno' };
-  ['a','b','c'].forEach(s => ['leden','unor'].forEach(m => { const i = new Image(); i.src = `img/${s}-${m}.webp`; }));
-
-  function zones() {
-    const z = Object.assign({}, COMMON, SIDE[state.style]);
-    stage.querySelectorAll('.zone').forEach(el => {
-      const [l, t, w, h] = z[el.dataset.z];
-      Object.assign(el.style, { left: l + '%', top: t + '%', width: w + '%', height: h + '%' });
-    });
-  }
-  function show() {
-    const next = imgs[1 - cur];
-    next.src = `img/${state.style}-${state.month}.webp`;
-    next.alt = `${label[state.style]}, banner ${state.month === 'unor' ? 'únor' : 'leden'}`;
-    const swap = () => { next.classList.add('on'); imgs[cur].classList.remove('on'); cur = 1 - cur; };
-    next.complete ? swap() : next.addEventListener('load', swap, { once: true });
-    zones();
-  }
-  document.querySelectorAll('.seg').forEach(seg => seg.addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return;
+{
+  const names = { a: 'A Červená výloha', b: 'B Světlá výloha', c: 'C Symbol jako okno' };
+  const imgs = document.querySelectorAll('#stage img');
+  const seg = document.querySelector('.seg');
+  let cur = 0;
+  ['a', 'c'].forEach(s => { new Image().src = `img/${s}-leden.webp`; });
+  seg.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
     seg.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    state[seg.dataset.ctl] = b.dataset.v; show();
-  }));
-  const t = document.getElementById('gridToggle');
-  t.addEventListener('click', () => {
-    const on = t.getAttribute('aria-pressed') !== 'true';
-    t.setAttribute('aria-pressed', on); stage.classList.toggle('show-grid', on);
+    const next = imgs[1 - cur];
+    next.src = `img/${b.dataset.v}-leden.webp`;
+    next.alt = `${names[b.dataset.v]}, banner`;
+    const swap = () => { next.classList.add('on'); imgs[cur].classList.remove('on'); imgs[cur].alt = ''; cur = 1 - cur; };
+    next.complete ? swap() : next.addEventListener('load', swap, { once: true });
   });
-  imgs[0].alt = 'B Světlá výloha, banner leden';
-  zones();
-})();
+}
 </script>
 </body>
 </html>
